@@ -1,10 +1,9 @@
-# Maxime Reynaud [Website](https://maxime-reynaud.com) · [Writeups](https://maxime-reynaud.com/writeups.html) · [LinkedIn](https://www.linkedin.com/in/maxime-reynaud-profile)
+# Maxime Reynaud 
+#### [Website](https://maxime-reynaud.com) · [Writeups](https://maxime-reynaud.com/writeups.html) · [LinkedIn](https://www.linkedin.com/in/maxime-reynaud-profile)
 
-An offensive security enthusiast, trying to find low-level vulnerabilities, and using AI for pentesting.
+I work on offensive security, low-level vulnerabilities and AI for pentesting
 
-I am a MSc Information Security student at UCL comming from a First-class BSc in Computer Science from the University of Exeter, including a year in cyber security at Schneider Electric. 
-
-
+A MSc Information Security student at UCL coming from a First-class BSc in Computer Science from the University of Exeter, including a year in cyber security at Schneider Electric. 
 
 ## Projects
 
@@ -28,7 +27,7 @@ My BSc dissertation: can generative AI spot buffer overflows in C? The repo has 
 
 ### [CVE Watcher](https://github.com/Stickman230/CVE_Watcher)
 
-A local Flask dashboard that pulls recent vulnerabilities from the NVD API and display's them in a comprehensive manner for a security team dashboard.
+A local Flask dashboard that pulls recent vulnerabilities from the NVD API and display them in a comprehensive manner for a security team dashboard.
 
 ## GitHub activity
 
